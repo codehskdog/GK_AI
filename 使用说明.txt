@@ -1,0 +1,67 @@
+建议先安装python运行环境和nodejs运行环境。
+
+nodejs安装地址 https://nodejs.cn/download/
+python安装地址 https://www.python.org/downloads/windows/
+python 3.10 以上版本即可 
+
+如果不懂怎么安装，可以询问其他ai助手使用。
+
+
+视频教程
+https://www.bilibili.com/video/BV18BJA6kEEw
+
+
+
+前置条件
+
+1. 访问 https://www.deepseek.com/ 
+
+点击 api开放平台，登陆后，找到 API keys
+
+新增一个key
+sk-xxxxxxx
+
+sk-25b64b349ac348a9bbd1a40b4ca76009
+
+2. 点击哈基米 Setup 1.0.2.part1.rar 安装应用在里面
+
+点击哈基米 Setup 1.0.2.exe 安装应用平台
+
+3. 下载skills中的文件并且解压
+
+4. 下载ai_gk.rar并且解压
+
+5. 启动哈基米 设置一个账户 然后点击设置模型管理，配置一个模型
+输入如下
+第一行名称输入 DeepSeek
+第二行模型名输入 deepseek-v4-flash或者deepseek-v4-pro
+第三行API_URL 输入https://api.deepseek.com/anthropic
+第四行的 API_TOKEN 输入 sk-xxxxxxx (第一步获取的)
+保存
+
+然后点击 设置，技能管理，上传刚刚解压的三个技能。
+点击插件包，创建插件包，勾选那三个技能，然后保存。
+
+返回首页，点击新增应用，选择ai_gk的解压目录。
+
+点击新增的应用，点击插件配置，点击勾选你创建的插件包。
+
+
+以上后就可以正常使用了。
+
+由于应用商店和应用在git，ti子原因，就提供了压缩包。
+
+
+如果报错注意，不报错忽略
+
+如果报错无法执行Python什么的，看顶部的安装。
+如果claude报城市无法使用，打开c盘/用户/你的用户/.claude.json
+
+{
+....
+"hasCompletedOnboarding": true // 加上这行
+....
+}
+
+
+
